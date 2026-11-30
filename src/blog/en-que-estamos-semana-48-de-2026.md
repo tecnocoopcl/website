@@ -1,5 +1,5 @@
 ---
-title: En qué estamos, semana 48
+title: "¿En qué estamos? Semana 48"
 description: "Reporte semanal de la cooperativa, semana 48 de 2026, del 23 al 29 de noviembre: medio, el correo de la cooperativa, pruebas con IA propia, presentaciones, el dominio definitivo y el cierre de la versión 3 de espacio."
 resumen: "medio ya corre el sitio y la API, llega el correo de la cooperativa, probamos IA en nuestro propio equipo y cerramos la versión 3 de espacio."
 autor: alejandro-bustos-nunez
