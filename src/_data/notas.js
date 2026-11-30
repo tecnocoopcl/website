@@ -17,8 +17,33 @@ module.exports = [
     titulo: "espacio, versión 3",
     abierta: false,
     intro:
-      "Estamos trabajando en la versión 3 de espacio. Para llegar a una versión estable, publicamos betas que puedes probar. Si prefieres no arriesgar, la versión estable sigue siendo la 2.",
+      "Estamos trabajando en la versión 3 de espacio. Para llegar a una versión estable, publicamos betas que puedes probar. La versión 2 ya no recibe cambios: todo lo nuevo y los arreglos llegan por la beta.",
     versiones: [
+      {
+        version: "3.0.0-beta.14",
+        fecha: "2026-11-30",
+        cambios: [
+          c("Archivos", "Bóveda: una carpeta del Pod (Boveda/) cuyo contenido se cifra en tu computador antes de subir. El servidor guarda los archivos, pero no puede leerlos. Se activa en Configuración › Bóveda, que te entrega un código de recuperación para abrirla en otro computador: guárdalo bien."),
+          c("Archivos", "La Bóveda se usa como cualquier carpeta: subir, abrir, descargar y ver videos, incluso adelantándolos. Por ahora no se comparte ni se sincroniza, y las apps web y los asistentes no la ven."),
+          c("Archivos", "Encuentra de nuevo tu buzón de Correo con la identidad en id.tecnocooperativa.cl."),
+          c("Trenzador", "Anonimización asistida: busca en tu computador correos, teléfonos y RUT y, si lo aceptas, le pide a la IA de la cooperativa que proponga nombres, cargos y lugares. Tú decides cada reemplazo: en una aparición, en la fuente o en toda la unidad. La clave de seudónimos queda en un área privada que no se exporta."),
+          c("Trenzador", "Exporta la copia fiel o la anonimizada de una fuente, a tu computador o al Pod, y abre después su ubicación en Archivos."),
+          c("Trenzador", "Fotografías: marca zonas de una imagen y codifica cada recorte como un pasaje, sin tocar el original. En macOS también lee documentos de Pages."),
+          c("Trenzador", "Línea de tiempo: los pasajes pueden servir de evidencia de acontecimientos, reunir versiones de varias fuentes y ordenarse en una secuencia, con fechas exactas, aproximadas o imprecisas."),
+          c("Trenzador", "El Libro de códigos muestra en cuántas fuentes aparece cada código, la red guarda la posición de los nodos y se exporta como SVG, y los cabos sueltos son una lista de tareas. Suma tutoriales y una ventana con los atajos de teclado."),
+          c("Diagramador", "Claude u otro asistente (desde Asistentes) puede listar, leer, crear y editar diagramas, y la vista se actualiza cuando lo hace. Usa los mismos colores y medidas que el resto de espacio."),
+          c("Notas", "espacio guarda en tu computador una copia de tus documentos de texto y la mantiene al día con los cambios del Pod, sin recargar. Las búsquedas usan esa copia."),
+          c("", "Los títulos largos del Epígrafe se cortan con «…» y ya no pisan la columna vecina."),
+        ],
+      },
+      {
+        version: "3.0.0-beta.13",
+        fecha: "2026-11-25",
+        cambios: [
+          c("Encuestador", "Pasos, además de secciones: un paso parte una página nueva, y quien responde ve un paso a la vez, con su avance («Paso 2 de 3»). La vista previa también va por pasos."),
+          c("", "Asistentes, en Configuración: deja que Claude (u otro cliente compatible con MCP) use Notas, Escribir, Por Hacer, Calendario, Encuestador, Presentaciones y Trenzador con tu sesión. Viene apagado, y tú eliges qué aplicaciones se exponen."),
+        ],
+      },
       {
         version: "3.0.0-beta.12",
         fecha: "2026-11-25",
