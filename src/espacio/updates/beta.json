@@ -1,17 +1,17 @@
 {
-  "version": "3.0.0-beta.13",
+  "version": "3.0.0-beta.14",
   "dmg": {
-    "file": "espacio-3.0.0-beta.13-arm64.dmg",
-    "url": "https://pods.tecnocooperativa.cl/tecnocooperativa/espacio/versiones/espacio-3.0.0-beta.13-arm64.dmg",
-    "sha512": "NbkQfK/sZLKSa485tCfqy12BFakH5r/bvT25t0a/UxlhxBM4vGL8m+s1iVxRymgwOLuUdeq7uZ0iz2Px/22HGw==",
-    "size": 127715607
+    "file": "espacio-3.0.0-beta.14-arm64.dmg",
+    "url": "https://pods.tecnocooperativa.cl/tecnocooperativa/espacio/versiones/espacio-3.0.0-beta.14-arm64.dmg",
+    "sha512": "dZKW0oWfv91YbY+Tg9JD2ONF/d88djRXoH9n6icQf5M3SD+agnMu/BiIsM1rL4ciVifi0iBfUr4A9cQLBDtVHw==",
+    "size": 127758000
   },
   "dmgX64": {
-    "file": "espacio-3.0.0-beta.13-x64.dmg",
-    "url": "https://pods.tecnocooperativa.cl/tecnocooperativa/espacio/versiones/espacio-3.0.0-beta.13-x64.dmg",
-    "sha512": "QbyN4S+rp/WHmxMXNVDSWqzfeMvk61v8xh1bRIgaA8K4zkeTXjONq4vq2H4mRtf8gKybYzlMXwmMm4ULCQnkUQ==",
-    "size": 134692883
+    "file": "espacio-3.0.0-beta.14-x64.dmg",
+    "url": "https://pods.tecnocooperativa.cl/tecnocooperativa/espacio/versiones/espacio-3.0.0-beta.14-x64.dmg",
+    "sha512": "4hx3J+DcZ4Pi3OlSOeJsPf6NUyBiMKuSu1UQnYPS8hg2tfz9wDfU+z7oO15Xxm2kn5Os9UvBQForBim1wscShg==",
+    "size": 134721566
   },
-  "notes": "Encuestador con pasos: una página a la vez con su avance. Asistentes en Configuración: Claude puede usar tus apps de espacio con tu sesión. Incluye todo lo de la beta.12 (Correo y migración a tecnocooperativa.cl).",
-  "date": "2026-11-26T02:46:43.398Z"
+  "notes": "Bóveda: una carpeta del pod cifrada en este equipo. Trenzador: revisión de datos sensibles con la IA de la cooperativa, fotografías, documentos Pages, red persistente y línea de tiempo. Diagramador: los asistentes pueden crear y editar diagramas.",
+  "date": "2026-11-30T03:06:06.543Z"
 }
