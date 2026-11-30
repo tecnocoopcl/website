@@ -52,6 +52,14 @@ module.exports = function (eleventyConfig) {
     collectionApi.getFilteredByTag("blog").filter((e) => !e.data.borrador)
   );
 
+  // Los reportes de la serie «¿En qué estamos?», por su dirección
+  // (en-que-estamos-semana-…). La portada enlaza el último.
+  eleventyConfig.addCollection("enQueEstamos", (collectionApi) =>
+    collectionApi
+      .getFilteredByTag("blog")
+      .filter((e) => !e.data.borrador && e.page.fileSlug.startsWith("en-que-estamos-"))
+  );
+
   eleventyConfig.addCollection("docsSections", (collectionApi) => {
     const docs = collectionApi
       .getFilteredByTag("docs")

@@ -1,6 +1,8 @@
 ---
 layout: base.njk
 title: Inicio
+eleventyImport:
+  collections: ["enQueEstamos"]
 description: "Tecnocooperativa: tus datos en un lugar tuyo, una identidad que es tuya y aplicaciones que no se quedan con lo tuyo. Una cooperativa digital en etapa de organización inicial."
 ---
 {#- Orden: qué es (en palabras simples), cómo funciona, qué puedes usar,
@@ -14,6 +16,10 @@ description: "Tecnocooperativa: tus datos en un lugar tuyo, una identidad que es
       <a class="btn btn-primary" href="/empieza/">Empieza aquí</a>
       <a class="btn btn-secondary" href="/como-funciona/">Cómo funciona</a>
     </div>
+    {%- set reporte = collections.enQueEstamos | last %}
+    {%- if reporte %}
+    <p class="hero__docs">Lo último: <a href="{{ reporte.url }}">{{ reporte.data.title }}</a></p>
+    {%- endif %}
   </div>
 </section>
 
