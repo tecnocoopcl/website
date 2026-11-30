@@ -24,6 +24,16 @@
           </a>
         </li>
         {% endif %}
+        {% if site.entrarNavItem %}
+        <li class="nav-item nav-item--dropdown nav-item--entrar">
+          <button type="button" class="nav-dropdown-toggle nav-entrar" aria-haspopup="true" aria-expanded="false" aria-controls="nav-dropdown-entrar">{{ site.entrarNavItem.text }}</button>
+          <ul class="nav-dropdown-menu" id="nav-dropdown-entrar">
+            {% for sub in site.entrarNavItem.dropdown %}
+            <li><a href="{{ sub.url }}"{% if page.url == sub.url %} aria-current="page"{% endif %}>{{ sub.text }}</a></li>
+            {% endfor %}
+          </ul>
+        </li>
+        {% endif %}
         {% if site.ctaNavItem %}
         <li class="nav-item">
           <a class="nav-cta" href="{{ site.ctaNavItem.url }}"{% if page.url == site.ctaNavItem.url %} aria-current="page"{% endif %}>{{ site.ctaNavItem.text }}</a>

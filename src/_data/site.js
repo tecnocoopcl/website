@@ -30,6 +30,16 @@ module.exports = {
   ],
   // Siempre se renderiza al final del nav, ver partials/nav.njk.
   statusNavItem: { text: "Estado", url: "/estado/" },
+  // Para socios: un menú con las puertas de entrada, antes de «Súmate». Cuando
+  // haya cobros, «Pagos» va aquí, junto a «Mi cuenta».
+  entrarNavItem: {
+    text: "Entrar",
+    dropdown: [
+      { text: "Mis archivos", url: "https://archivos.tecnocooperativa.cl" },
+      { text: "Descargar espacio", url: "/aplicaciones/espacio/" },
+      { text: "Mi cuenta", url: "https://pods.tecnocooperativa.cl/.account/" },
+    ],
+  },
   // El botón destacado al final del nav.
   ctaNavItem: { text: "Súmate", url: "/sumate/" },
   // El pie de página es el mapa del sitio.
