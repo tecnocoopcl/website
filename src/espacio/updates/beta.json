@@ -1,17 +1,17 @@
 {
-  "version": "3.0.0-beta.15",
+  "version": "3.0.0-beta.16",
   "dmg": {
-    "file": "espacio-3.0.0-beta.15-arm64.dmg",
-    "url": "https://pods.tecnocooperativa.cl/tecnocooperativa/espacio/versiones/espacio-3.0.0-beta.15-arm64.dmg",
-    "sha512": "cUkjnhftScm4UJPtXnlfy267pkbIPDBAaRXCWIaQygRmQcnEC+BeYC6A5Bsz1vPB2fDzQZ2B32z+cW41YVA1uQ==",
-    "size": 127781997
+    "file": "espacio-3.0.0-beta.16-arm64.dmg",
+    "url": "https://pods.tecnocooperativa.cl/tecnocooperativa/espacio/versiones/espacio-3.0.0-beta.16-arm64.dmg",
+    "sha512": "fZpR6wu3m+ONWQTepcjk4nZ0/Wi+/ock6c+1r/SYIHOnna8AKRvTt5u9hgri+MUBDKzQyofziLDvAe/Symy0sQ==",
+    "size": 127797955
   },
   "dmgX64": {
-    "file": "espacio-3.0.0-beta.15-x64.dmg",
-    "url": "https://pods.tecnocooperativa.cl/tecnocooperativa/espacio/versiones/espacio-3.0.0-beta.15-x64.dmg",
-    "sha512": "i/2ulmHmCQxgJyBLbufZp+K5i5jNfWMgnH6h72d80sDRo2x4vgsimUXHoOH8ZO+Ml3XmxeNc1ER0ZceTbptoLA==",
-    "size": 134751960
+    "file": "espacio-3.0.0-beta.16-x64.dmg",
+    "url": "https://pods.tecnocooperativa.cl/tecnocooperativa/espacio/versiones/espacio-3.0.0-beta.16-x64.dmg",
+    "sha512": "9M/fqxiac81RP0eoDA0b17T59aJO/lROMBfSN6RlYXkfzHKnTLEhz3iujai5YyYIg+Gz/xr5JPrD+HE/oFErtA==",
+    "size": 134740627
   },
-  "notes": "Trenzador con menú lateral, temas contemporáneos y unidades en la Bóveda; apps en su propia ventana; pedidos a la IA firmados con tu sesión.",
-  "date": "2026-12-02T13:02:39.710Z"
+  "notes": "La IA de la cooperativa llega a las mini-apps (el asistente de Notas) con acuerdo y topes; Diagramador con cartografía institucional, capas y exportación SVG/JSON.",
+  "date": "2026-12-03T01:13:01.666Z"
 }
