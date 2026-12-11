@@ -1,48 +1,89 @@
 ---
+# BORRADOR: reporte de la semana 48, para completar durante la semana.
+# Mientras tenga `borrador: true` se ve en `npm run dev` y no se publica.
+# Los comentarios <!-- … --> no se ven en la página: son notas para completar.
+borrador: false
 title: "¿En qué estamos? Semana 48"
-description: "Reporte semanal de la cooperativa, semana 48 de 2026, del 23 al 29 de noviembre: medio, el correo de la cooperativa, pruebas con IA propia, presentaciones, el dominio definitivo y el cierre de la versión 3 de espacio."
-resumen: "medio ya corre el sitio y la API, llega el correo de la cooperativa, probamos IA en nuestro propio equipo y cerramos la versión 3 de espacio."
+description: "Reporte semanal de la cooperativa, semana 48 de 2026, del 23 al 29 de noviembre: la beta.14 con una Bóveda cifrada en Archivos y Trenzador con anonimización asistida, Correo en espacio, Encuestador por pasos y solo para socios, asistentes como Claude, Documentos al día e identidad propia para las aplicaciones."
+resumen: "Sale la beta.14 con la Bóveda y un Trenzador que ayuda a anonimizar, Correo llega a espacio, el Encuestador se responde por pasos y solo con sesión, Claude puede usar tus apps si lo permites, y las aplicaciones de la cooperativa tienen identidad propia."
 autor: alejandro-bustos-nunez
-date: 2026-11-24
+date: 2026-11-30
 ---
-Con este reporte inauguramos el blog. Cada semana vamos a contar aquí que se ha trabajado y que viene. En este reporte encontrarás la continuación del último anuncio hecho por el grupo de WhatsApp. Si quieres conocer el detalle de cada versión de espacio, lo encuentras en las [notas de versión](/notas-de-version/).
+Seguimos con el reporte semanal. Si te perdiste el anterior, está en [¿En qué estamos? Semana 47](/blog/en-que-estamos-semana-47-de-2026/). El detalle de cada versión de espacio está en las [notas de versión](/notas-de-version/).
 
-## Administración de nuestro medio tecnológico
+## Correo llega a espacio
 
-Estamos construyendo la plataforma "medio", que es la forma que tendremos de medir y organizar los servicios de la cooperativa en la infraestructura distribuída de la cooperativa, sin depender de nubes de terceros. Se administra desde una consola que muestra cada servicio con métricas relevantes para la gestión de la operación, sus registros y su consumo eléctrico, entre otras.
+La semana pasada contamos que la cooperativa ya recibía correo. Ahora también se puede leer: la beta 3.0.0-beta.12 trae la aplicación **Correo**. Al activar la casilla, la cooperativa puede dejar los mensajes que llegan en tu [Pod](/como-funciona/#pods), sin poder leer ni borrar lo que ya tienes. La aplicación muestra remitente, asunto, texto y adjuntos, y guarda el original para que lo abras con cualquier programa de correo.
 
-Los servicios que hoy entrega la cooperativa han sido migrados a medio, dado que así también podemos hacer un mejor diseño de costos de la infraestructura.
+La beta.14 corrige un error que impedía a Archivos encontrar tu buzón con la identidad nueva en `id.tecnocooperativa.cl`.
 
-## Correo de entrada
+Por ahora la cooperativa solo recibe correo, no lo envía. Si quieres una casilla, escríbenos a correo@tecnocooperativa.cl.
 
-La cooperativa ya puede recibir correos (por ahora no puede enviar). La primera dirección es correo@tecnocooperativa.cl, y se levantó para poder tener un canal de comunicación con interesados y gente que llega a la página. Este servicio no ha sido habilitado para todos, pero puede solicitarse. Lo que llega queda en el [Pod](/como-funciona/#pods) asociado, y la cooperativa no puede leer ni borrar lo que ya tienes. La aplicación Correo de espacio se encuentra en camino al lanzamiento de la próxima versión beta.
+<!-- Completar: cuántas casillas se activaron esta semana, si hubo problemas. -->
 
-## Pruebas con IA
+## Encuestador, solo para socios
 
-En la actualidad, tenemos un modelo de lenguaje (*qwen3:4b-instruct*) que corre en la infraestructura de la cooperativa. La beta.9 de espacio trae la aplicación IA, que es una prueba de concepto para este tipo de interacciones. Por ahora, considera un chat y tareas listas en modo generativo como resumir, reescribir más claro, lluvia de ideas y traducir al inglés. Las conversaciones se guardan en tu Pod. Por ahora es un experimento, para conocer qué se puede hacer con nuestro propio equipo.
+El Encuestador tuvo varios cambios:
 
-Cabe mencionar que la primera interacción, puede tener una alta latencia, dado que el computador se enciende automáticamente, y luego carga el modelo antes de responder. Puedes verificar el Estado del nodo antes de interactuar. Cabe destacar que el modelo, cuando está trabajando en una respuesta, puede alcanzar un consumo de hasta 130 watts, el promedio de la cooperativa en la actualidad es de 7 watts.
+- **Secciones** entre las preguntas, con título y una explicación, para agrupar las preguntas de un mismo tema (beta.11).
+- **Pasos** (beta.13): un paso parte una página nueva, y quien responde ve un paso a la vez, con su avance («Paso 2 de 3»).
+- **Importar una encuesta desde un archivo JSON**, que se abre como borrador para revisarla antes de publicar (beta.11).
+- **Las encuestas ahora son solo para socios.** Para responder hay que iniciar sesión con la cuenta de la cooperativa, y cada respuesta queda asociada a quien la envía, salvo que la encuesta sea anónima: ahí también se pide la sesión, pero no se guarda quién respondió. Además, las respuestas se revisan según el tipo de pregunta antes de guardarlas.
 
-## Presentaciones
+La beta.12 también corrige dos errores: el Encuestador se caía al crear una encuesta nueva, y en el tema oscuro sus tarjetas se montaban unas sobre otras.
 
-La beta.9 también trae una aplicación nueva para armar presentaciones. Sus funcionalidades actuales son: armar dispositivas simples, usa formato JSON, tiene un modo presentación, que permite visualizar la siguiente diapositiva y un cronómetro en una segunda pantalla.
+## Asistentes: Claude usa tus aplicaciones, si tú quieres
 
-## Dominio definitivo
+La beta.13 agrega en *Configuración* la sección **Asistentes**. Ahí puedes dejar que Claude (u otro cliente compatible con MCP) use Notas, Escribir, Por Hacer, Calendario, Encuestador, Presentaciones y Trenzador **con tu sesión**. Viene apagado, y tú eliges qué aplicaciones se exponen.
 
-Todo pasa a tecnocooperativa.cl, el sitio, la API, los Pods, los WebID, Música y Audioteca. Esta migración ocurre debido a que la cooperativa inició sus operaciones ligada al dominio personal de uno de sus socios.
+La beta.14 suma el Diagramador: un asistente puede listar, leer, crear y editar diagramas, y la vista se actualiza cuando lo hace.
 
-Dada esta migración muchos servicios han sido deprecados directamente sin un plan de contigencia o de descenso. Por lo que probablemente tengas que instalar espacio desde cero. 
+## Documentos al día
 
-Para hacerlo, sigue la [guía de instalación de espacio](/docs/comenzando/instalar-espacio/).
+Desde la beta.14, espacio guarda en tu computador una copia de tus documentos de texto (`.md` y `.txt`), y la mantiene al día cuando algo cambia en el Pod, sin que tengas que recargar. Esa copia es la que usan las búsquedas de Notas, así que ya no hace falta bajar todo desde el Pod cada vez. Los detalles están en el [ADR-040](https://github.com/tecnocoopcl/espacio/blob/release/3.0.0-beta/docs/ADR-040-espejo-local.md).
 
-## El sitio, reorganizado
+## Bóveda: una carpeta cifrada en Archivos
 
-Las novedades de cada versión de espacio ahora están en las [Notas de versión](/notas-de-version/), desde la 1.3 hasta la beta más reciente, y no solo por WhatsApp. El sitio también suma las páginas [Cómo funciona](/como-funciona/), [Empieza aquí](/empieza/), [Súmate](/sumate/), [Privacidad](/privacidad/) y un [glosario](/docs/glosario/), y la sección [Plataformas](/plataformas/), con Música, Audioteca y Academia.
+Hasta ahora, lo que guardabas en tu Pod lo podía leer el servidor de la cooperativa. Con la **Bóveda**, que llega en la beta.14, puedes proteger una carpeta: `Boveda/` en la raíz de tu Pod. Lo que pones ahí se cifra **en tu computador** antes de subir, así que el servidor guarda los archivos pero no puede leerlos.
 
-## Lo que viene: estabilizar, segurizar la beta.
+- Se activa en *Configuración › Bóveda*, que te entrega un **código de recuperación** para abrirla en otro computador. Guárdalo bien.
+- Se usa desde **Archivos** como cualquier carpeta: subir, abrir, descargar y ver videos, incluso adelantándolos.
+- Por ahora no se comparte con otras personas ni se sincroniza con carpetas de tu computador, y las aplicaciones web y los asistentes como Claude no pueden verla.
 
-Espacio ha avanzado muchisimo desde que inició su desarrollo. Buscamos cerrar la versión 3 de espacio, para lanzarla como la nueva versión estable.
+Es el primer paso para proteger material delicado, como los originales de una investigación, antes de que espacio 3 sea la versión estable. El detalle técnico está en el [ADR-041](https://github.com/tecnocoopcl/espacio/blob/release/3.0.0-beta/docs/ADR-041-boveda.md).
 
-Antes de que esto ocurra, haremos dos cosas: alinear espacio y los servicios de la cooperativa con la Ley de Protección de Datos Personales de Chile (Ley 21.719), y hacer una revisión de ciberseguridad. Son hitos importantes para el funcionamiento de nuestra infraestructura soberana.
+## Trenzador: anonimizar, fotografías y línea de tiempo
 
-Si quieres probar la beta, activa "Recibir versiones beta" en *Configuración*, pestaña *Actualizaciones*. Si prefieres no arriesgar, la versión estable sigue siendo la 2, y recibe actualiciones constantemente.
+La beta.14 trae muchas novedades para Trenzador. Las principales:
+
+- **Anonimización asistida.** Trenzador busca en tu computador correos, teléfonos y RUT en una fuente y, si lo aceptas, le pide a la IA de la cooperativa que proponga otros datos sensibles, como nombres, cargos o lugares. Tú decides cada reemplazo: en una aparición, en la fuente o en toda la unidad. La clave que une cada seudónimo con su identidad queda en un área privada que no se exporta ni se envía.
+- **Copia fiel o anonimizada.** Puedes exportar cualquiera de las dos versiones de una fuente, a tu computador o al Pod, y abrir después su ubicación en Archivos.
+- **Fotografías.** Puedes marcar zonas de una imagen y codificar cada recorte como un pasaje, sin tocar el original.
+- **Línea de tiempo.** Los pasajes pueden servir de evidencia de acontecimientos, reunir versiones de varias fuentes y ordenarse en una secuencia, con fechas exactas, aproximadas o imprecisas.
+- **Más herramientas de análisis.** El Libro de códigos muestra en cuántas fuentes aparece cada código. La red guarda la posición de los nodos y se exporta como SVG. Los cabos sueltos son una lista de tareas, y en macOS se pueden leer documentos de Pages.
+
+## Un caso de uso: Trenzador
+
+Raúl Zuleta, socio de la cooperativa, contó cómo Trenzador nació para reunir un corpus etnográfico disperso y terminó acompañando su análisis: [Construir Trenzador también fue parte del análisis](/blog/construir-trenzador-tambien-fue-analizar/). Si usas espacio para algo propio, nos interesa conocerlo.
+
+## Las aplicaciones de la cooperativa tienen identidad propia
+
+Para dejar el correo en tu Pod, la cooperativa necesita que una aplicación escriba ahí aunque tú no estés conectado. Hasta ahora esa identidad se armaba a mano y dependía de la cuenta de una persona. El 24 de noviembre, al rehacer el servidor de los Pods, ese vínculo se perdió y el correo llegaba, pero no se podía guardar.
+
+Ahora **medio da de alta las aplicaciones**, igual que da identidad a los socios. Cada aplicación tiene su propio WebID, y antes de que pueda escribir en un Pod, la cooperativa la revisa y la **certifica**. En la certificación se fija en qué carpeta de tu Pod puede trabajar (por ejemplo, `Aplicaciones/correo/`) y qué puede hacer ahí. Para Correo, solo agregar mensajes nuevos.
+
+Esto importa por dos razones. La primera es que ninguna aplicación queda atada a la cuenta de un socio. La segunda es que, si una aplicación se retira, sus permisos no reviven aunque después aparezca otra con el mismo nombre. Tú sigues decidiendo: el permiso lo das en tu Pod, y lo puedes quitar cuando quieras.
+
+## La mudanza a tecnocooperativa.cl
+
+Terminamos de mudar lo principal al dominio de la cooperativa: los Pods, las identidades, la API y las aplicaciones Archivador, Notas, Por Hacer y Encuestador. Con la beta.12, espacio ya no depende de ningún dominio anterior para funcionar. El detalle está en [Nos mudamos a tecnocooperativa.cl](/blog/nos-mudamos-a-tecnocooperativa-cl/).
+
+Si usas la beta, **tienes que volver a iniciar sesión** con tu cuenta en `pods.tecnocooperativa.cl`. Las cuentas del servidor anterior ya no reciben avisos ni mensajes.
+
+<!-- Actualizar si cambió algo desde el reporte de la mudanza: ¿se migraron los socios pendientes (Daphne, Tomás, Gonzalo)? ¿se apagó el servidor anterior? ¿Árbol ya tiene dirección nueva? -->
+
+## Lo que viene
+
+Desde ahora, **todo el trabajo va a la beta de espacio 3**. La versión 2 ya no va a recibir cambios, ni siquiera arreglos: la puedes seguir usando, pero lo nuevo y lo que se corrija va a llegar solo por la beta.
+
+Para pasarte, activa "Recibir versiones beta" en *Configuración*, pestaña *Actualizaciones*.

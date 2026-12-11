@@ -1,89 +1,72 @@
 ---
-# BORRADOR: reporte de la semana 49, para completar durante la semana.
-# Mientras tenga `borrador: true` se ve en `npm run dev` y no se publica.
-# Los comentarios <!-- … --> no se ven en la página: son notas para completar.
-borrador: false
 title: "¿En qué estamos? Semana 49"
-description: "Reporte semanal de la cooperativa, semana 49 de 2026, del 30 de noviembre al 6 de diciembre: la beta.14 con una Bóveda cifrada en Archivos y Trenzador con anonimización asistida, Correo en espacio, Encuestador por pasos y solo para socios, asistentes como Claude, Documentos al día e identidad propia para las aplicaciones."
-resumen: "Sale la beta.14 con la Bóveda y un Trenzador que ayuda a anonimizar, Correo llega a espacio, el Encuestador se responde por pasos y solo con sesión, Claude puede usar tus apps si lo permites, y las aplicaciones de la cooperativa tienen identidad propia."
+description: "Reporte semanal de la cooperativa, semana 49 de 2026, del 30 de noviembre al 6 de diciembre: las betas 15 y 16 de espacio, con un Trenzador reordenado que guarda sus unidades en la Bóveda, la IA cooperativa firmada con tu sesión, mini-apps que pueden conversar con ella, un Diagramador para cartografías y apps en su propia ventana."
+resumen: "Trenzador se reordena y guarda sus unidades en la Bóveda, la IA cooperativa solo responde con tu sesión, las mini-apps pueden usarla, el Diagramador suma capas y cartografías, y cada app se puede abrir en su propia ventana."
 autor: alejandro-bustos-nunez
-date: 2026-11-30
+date: 2026-12-06
 ---
 Seguimos con el reporte semanal. Si te perdiste el anterior, está en [¿En qué estamos? Semana 48](/blog/en-que-estamos-semana-48-de-2026/). El detalle de cada versión de espacio está en las [notas de versión](/notas-de-version/).
 
-## Correo llega a espacio
+El 2 de diciembre salieron dos betas de espacio, la 3.0.0-beta.15 y la beta.16. Casi todo lo que cuento aquí viene en ellas.
 
-La semana pasada contamos que la cooperativa ya recibía correo. Ahora también se puede leer: la beta 3.0.0-beta.12 trae la aplicación **Correo**. Al activar la casilla, la cooperativa puede dejar los mensajes que llegan en tu [Pod](/como-funciona/#pods), sin poder leer ni borrar lo que ya tienes. La aplicación muestra remitente, asunto, texto y adjuntos, y guarda el original para que lo abras con cualquier programa de correo.
+## Trenzador: un orden nuevo, y las unidades en la Bóveda
 
-La beta.14 corrige un error que impedía a Archivos encontrar tu buzón con la identidad nueva en `id.tecnocooperativa.cl`.
+La beta.15 reordena Trenzador:
 
-Por ahora la cooperativa solo recibe correo, no lo envía. Si quieres una casilla, escríbenos a correo@tecnocooperativa.cl.
+- **Un menú de proceso vertical** a la izquierda, que se pliega a una franja de iconos. Las vistas siguen el orden del trabajo: **Corpus → Análisis → Visualizaciones**, y los pasos con algo pendiente muestran un aviso.
+- **Abre directo la última unidad**, sin pantalla de entrada. Las unidades se cambian desde el menú lateral o desde *Archivo*.
+- **Responde más rápido** al escribir y al moverse por la red. ⌘S guarda lo que tengas entre manos en la vista activa.
 
-<!-- Completar: cuántas casillas se activaron esta semana, si hubo problemas. -->
+Además, Trenzador ahora **guarda las unidades hermenéuticas en la [Bóveda](/blog/en-que-estamos-semana-48-de-2026/)** de tu Pod, la carpeta que se cifra en tu computador antes de subir. La unidad sigue siendo una copia de trabajo en tu computador, y la réplica cifrada es la de referencia. Antes de subir, Trenzador la compara con la del Pod para no pisar los cambios que hayas hecho desde otro computador.
 
-## Encuestador, solo para socios
+## La IA de la cooperativa, solo con tu sesión
 
-El Encuestador tuvo varios cambios:
+Los pedidos a la IA de la cooperativa (las aplicaciones IA y Generativa, y la revisión de datos sensibles de Trenzador) ahora **van firmados con tu sesión de socio**. Así medio puede negarse a encender el computador de la IA con pedidos anónimos, que gastan energía sin que sepamos de quién vienen.
 
-- **Secciones** entre las preguntas, con título y una explicación, para agrupar las preguntas de un mismo tema (beta.11).
-- **Pasos** (beta.13): un paso parte una página nueva, y quien responde ve un paso a la vez, con su avance («Paso 2 de 3»).
-- **Importar una encuesta desde un archivo JSON**, que se abre como borrador para revisarla antes de publicar (beta.11).
-- **Las encuestas ahora son solo para socios.** Para responder hay que iniciar sesión con la cuenta de la cooperativa, y cada respuesta queda asociada a quien la envía, salvo que la encuesta sea anónima: ahí también se pide la sesión, pero no se guarda quién respondió. Además, las respuestas se revisan según el tipo de pregunta antes de guardarlas.
+La firma está atada a una clave que solo tiene tu computador y no sirve para entrar a tu Pod. Si no has iniciado sesión, no se envía nada y espacio te pide entrar.
 
-La beta.12 también corrige dos errores: el Encuestador se caía al crear una encuesta nueva, y en el tema oscuro sus tarjetas se montaban unas sobre otras.
+## Mini-apps que conversan con la IA
 
-## Asistentes: Claude usa tus aplicaciones, si tú quieres
+Con la SDK 0.6.0, una mini-app del catálogo de la cooperativa puede conversar con la IA cooperativa a través de espacio. Antes del primer envío, espacio te pide acuerdo y te dice a dónde va el texto, que el pedido va con tu cuenta y qué queda registrado. La mini-app no gana acceso a internet ni a más carpetas de tu Pod.
 
-La beta.13 agrega en *Configuración* la sección **Asistentes**. Ahí puedes dejar que Claude (u otro cliente compatible con MCP) use Notas, Escribir, Por Hacer, Calendario, Encuestador, Presentaciones y Trenzador **con tu sesión**. Viene apagado, y tú eliges qué aplicaciones se exponen.
+Solo pueden pedirlo las apps del catálogo que viene con espacio, no un sitio cualquiera, y cada una tiene topes de mensajes, de texto y de pedidos por minuto.
 
-La beta.14 suma el Diagramador: un asistente puede listar, leer, crear y editar diagramas, y la vista se actualiza cuando lo hace.
+## Diagramador: capas y cartografías
 
-## Documentos al día
+La beta.16 trae varias novedades para el Diagramador:
 
-Desde la beta.14, espacio guarda en tu computador una copia de tus documentos de texto (`.md` y `.txt`), y la mantiene al día cuando algo cambia en el Pod, sin que tengas que recargar. Esa copia es la que usan las búsquedas de Notas, así que ya no hace falta bajar todo desde el Pod cada vez. Los detalles están en el [ADR-040](https://github.com/tecnocoopcl/espacio/blob/release/3.0.0-beta/docs/ADR-040-espejo-local.md).
+- **Plantilla «Cartografía institucional»**, con una paleta de espacios y **capas** que se pueden ocultar o bloquear. Los diagramas que ya tenías pasan a una capa *General* sin perder nada.
+- **Exporta** SVG y JSON editable, e **importa** copias sin pisar el original.
+- **Selección múltiple**, copiar y pegar, duplicar, alinear, distribuir y ordenar, además de menús contextuales, atajos y tutoriales básicos.
+- **Más espacio para el lienzo**: la lista de diagramas pasa a un menú *Diagramas* en la barra superior, y el inspector se oculta con ⌘\. Los textos sobre las formas ahora tienen contraste suficiente para leerse.
 
-## Bóveda: una carpeta cifrada en Archivos
+## Cada app en su propia ventana
 
-Hasta ahora, lo que guardabas en tu Pod lo podía leer el servidor de la cooperativa. Con la **Bóveda**, que llega en la beta.14, puedes proteger una carpeta: `Boveda/` en la raíz de tu Pod. Lo que pones ahí se cifra **en tu computador** antes de subir, así que el servidor guarda los archivos pero no puede leerlos.
+Desde la beta.15 puedes abrir una app en una ventana aparte: clic derecho en su pestaña › *Abrir en ventana nueva*. Sirve, por ejemplo, para tener una fuente de Trenzador a un lado y tus notas al otro. La misma beta trae los temas nuevos de espacio, claro y oscuro, con una tipografía unificada.
 
-- Se activa en *Configuración › Bóveda*, que te entrega un **código de recuperación** para abrirla en otro computador. Guárdalo bien.
-- Se usa desde **Archivos** como cualquier carpeta: subir, abrir, descargar y ver videos, incluso adelantándolos.
-- Por ahora no se comparte con otras personas ni se sincroniza con carpetas de tu computador, y las aplicaciones web y los asistentes como Claude no pueden verla.
+## En desarrollo: todavía no llega a una beta
 
-Es el primer paso para proteger material delicado, como los originales de una investigación, antes de que espacio 3 sea la versión estable. El detalle técnico está en el [ADR-041](https://github.com/tecnocoopcl/espacio/blob/release/3.0.0-beta/docs/ADR-041-boveda.md).
+Esta semana se trabajó bastante más de lo que salió en las betas. **Muchos de estos cambios todavía no se estabilizan en una beta**, así que aún no los puedes probar, y pueden cambiar o quedarse fuera antes de llegar.
 
-## Trenzador: anonimizar, fotografías y línea de tiempo
+En Trenzador:
 
-La beta.14 trae muchas novedades para Trenzador. Las principales:
+- **Nudos y tramas.** Trenzador adopta este lenguaje para hablar de las relaciones del análisis. El tutorial suma la curaduría relacional y distingue tres redes analíticas.
+- **Más tipos de fuente.** Se pueden agregar participantes y diagramas como fuentes. También se podrán declarar los tipos de fuente de cada unidad, con su identificador y su ficha, partiendo de una configuración para trabajo de campo o para investigación documental.
+- **Agregar fuentes más fácil.** Se podrán importar varias a la vez desde la última carpeta usada, arrastrar archivos a la ventana y conservar los identificadores originales al importar.
+- **Leer PDF sobre el original**, con una columna de fuentes con buscador. Al convertirlos a Markdown, cada página queda marcada y las citas se ubican por página («p. 12»).
+- **Hebras y temporalidades.** Se podrán explorar hebras en la red, reconstruir temporalidades e hilar fuentes candidatas desde la red.
+- **Más comodidad para trabajar.** Habrá paneles que cambian de ancho arrastrando su borde, un libro de códigos con los códigos de cada fuente, pasajes en tarjetas y borrado de relaciones en lote.
+- **Claude como ayudante de análisis.** Si se lo permites, Claude podrá buscar en un corpus, editar fuentes, códigos y pasajes, fusionar códigos, renombrar fuentes en bloque y limpiar relaciones. Además, se enterará de inmediato cuando cambien las herramientas de espacio.
 
-- **Anonimización asistida.** Trenzador busca en tu computador correos, teléfonos y RUT en una fuente y, si lo aceptas, le pide a la IA de la cooperativa que proponga otros datos sensibles, como nombres, cargos o lugares. Tú decides cada reemplazo: en una aparición, en la fuente o en toda la unidad. La clave que une cada seudónimo con su identidad queda en un área privada que no se exporta ni se envía.
-- **Copia fiel o anonimizada.** Puedes exportar cualquiera de las dos versiones de una fuente, a tu computador o al Pod, y abrir después su ubicación en Archivos.
-- **Fotografías.** Puedes marcar zonas de una imagen y codificar cada recorte como un pasaje, sin tocar el original.
-- **Línea de tiempo.** Los pasajes pueden servir de evidencia de acontecimientos, reunir versiones de varias fuentes y ordenarse en una secuencia, con fechas exactas, aproximadas o imprecisas.
-- **Más herramientas de análisis.** El Libro de códigos muestra en cuántas fuentes aparece cada código. La red guarda la posición de los nodos y se exporta como SVG. Los cabos sueltos son una lista de tareas, y en macOS se pueden leer documentos de Pages.
+En otras aplicaciones:
 
-## Un caso de uso: Trenzador
+- **Diagramador:** las flechas podrán llevar un texto corto.
+- **Archivos:** borrar mandará a la papelera del Pod, con *Deshacer*, y las carpetas se podrán descargar como ZIP.
 
-Raúl Zuleta, socio de la cooperativa, contó cómo Trenzador nació para reunir un corpus etnográfico disperso y terminó acompañando su análisis: [Construir Trenzador también fue parte del análisis](/blog/construir-trenzador-tambien-fue-analizar/). Si usas espacio para algo propio, nos interesa conocerlo.
+Parte de esto llegará en la beta.17, que estamos preparando.
 
-## Las aplicaciones de la cooperativa tienen identidad propia
-
-Para dejar el correo en tu Pod, la cooperativa necesita que una aplicación escriba ahí aunque tú no estés conectado. Hasta ahora esa identidad se armaba a mano y dependía de la cuenta de una persona. El 24 de noviembre, al rehacer el servidor de los Pods, ese vínculo se perdió y el correo llegaba, pero no se podía guardar.
-
-Ahora **medio da de alta las aplicaciones**, igual que da identidad a los socios. Cada aplicación tiene su propio WebID, y antes de que pueda escribir en un Pod, la cooperativa la revisa y la **certifica**. En la certificación se fija en qué carpeta de tu Pod puede trabajar (por ejemplo, `Aplicaciones/correo/`) y qué puede hacer ahí. Para Correo, solo agregar mensajes nuevos.
-
-Esto importa por dos razones. La primera es que ninguna aplicación queda atada a la cuenta de un socio. La segunda es que, si una aplicación se retira, sus permisos no reviven aunque después aparezca otra con el mismo nombre. Tú sigues decidiendo: el permiso lo das en tu Pod, y lo puedes quitar cuando quieras.
-
-## La mudanza a tecnocooperativa.cl
-
-Terminamos de mudar lo principal al dominio de la cooperativa: los Pods, las identidades, la API y las aplicaciones Archivador, Notas, Por Hacer y Encuestador. Con la beta.12, espacio ya no depende de ningún dominio anterior para funcionar. El detalle está en [Nos mudamos a tecnocooperativa.cl](/blog/nos-mudamos-a-tecnocooperativa-cl/).
-
-Si usas la beta, **tienes que volver a iniciar sesión** con tu cuenta en `pods.tecnocooperativa.cl`. Las cuentas del servidor anterior ya no reciben avisos ni mensajes.
-
-<!-- Actualizar si cambió algo desde el reporte de la mudanza: ¿se migraron los socios pendientes (Daphne, Tomás, Gonzalo)? ¿se apagó el servidor anterior? ¿Árbol ya tiene dirección nueva? -->
+<!-- Confirmar antes de publicar: ¿salió la beta.17? Si salió, mover lo que trae arriba como novedad y dejar aquí solo lo que siga en ramas (nudos y tramas, participantes y diagramas como fuentes, hebras y temporalidades, hilar candidatas, borrar relaciones en lote). -->
 
 ## Lo que viene
 
-Desde ahora, **todo el trabajo va a la beta de espacio 3**. La versión 2 ya no va a recibir cambios, ni siquiera arreglos: la puedes seguir usando, pero lo nuevo y lo que se corrija va a llegar solo por la beta.
-
-Para pasarte, activa "Recibir versiones beta" en *Configuración*, pestaña *Actualizaciones*.
+Seguimos estabilizando lo de arriba para que llegue a la beta. Para probar la beta, activa "Recibir versiones beta" en *Configuración*, pestaña *Actualizaciones*.
