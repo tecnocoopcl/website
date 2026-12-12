@@ -63,9 +63,7 @@ En otras aplicaciones:
 - **Diagramador:** las flechas podrán llevar un texto corto.
 - **Archivos:** borrar mandará a la papelera del Pod, con *Deshacer*, y las carpetas se podrán descargar como ZIP.
 
-Parte de esto llegará en la beta.17, que estamos preparando.
-
-<!-- Confirmar antes de publicar: ¿salió la beta.17? Si salió, mover lo que trae arriba como novedad y dejar aquí solo lo que siga en ramas (nudos y tramas, participantes y diagramas como fuentes, hebras y temporalidades, hilar candidatas, borrar relaciones en lote). -->
+Casi todo esto llegó después en la beta.18, del 12 de diciembre. Lo contamos en [¿En qué estamos? Semana 50](/blog/en-que-estamos-semana-50-de-2026/).
 
 ## Lo que viene
 
