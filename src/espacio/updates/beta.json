@@ -1,17 +1,17 @@
 {
-  "version": "3.0.0-beta.18",
+  "version": "3.0.0-beta.19",
   "dmg": {
-    "file": "espacio-3.0.0-beta.18-arm64.dmg",
-    "url": "https://pods.tecnocooperativa.cl/tecnocooperativa/espacio/versiones/espacio-3.0.0-beta.18-arm64.dmg",
-    "sha512": "s2pJchCrP+sav7jlmrVO26zDBj8lBcD/bhffkKEjLfEdxVJqk4cbGTCyU0uHE0k/H9uJ9VNKnPdoYDZMuAHPfw==",
-    "size": 128307294
+    "file": "espacio-3.0.0-beta.19-arm64.dmg",
+    "url": "https://pods.tecnocooperativa.cl/tecnocooperativa/espacio/versiones/espacio-3.0.0-beta.19-arm64.dmg",
+    "sha512": "KmXWFNJ5fubJvjJneIO9kKmThOfgGjV1Pjrg2NTTOqW/xq/Daq1pCwcOxrVg4bkPjxHVpM5RPO3vK2hV5KYeEw==",
+    "size": 128329543
   },
   "dmgX64": {
-    "file": "espacio-3.0.0-beta.18-x64.dmg",
-    "url": "https://pods.tecnocooperativa.cl/tecnocooperativa/espacio/versiones/espacio-3.0.0-beta.18-x64.dmg",
-    "sha512": "S5jP/YQJmkiwsoDIv4uidWsXx9Ofc+Lb1rvuq34/JUkaLywhaeuNLCBUjqljqqehlmHgCpIxZoY1QALp5rH9/A==",
-    "size": 135281612
+    "file": "espacio-3.0.0-beta.19-x64.dmg",
+    "url": "https://pods.tecnocooperativa.cl/tecnocooperativa/espacio/versiones/espacio-3.0.0-beta.19-x64.dmg",
+    "sha512": "4a3hPSyvqpwsMJBhXRAoXMIGfYkbS/d/fr27CeB1wfC7nAvwvrwsva0GycrAAe3OvzMEHKw+zt6Ur2ODGmzvfQ==",
+    "size": 135318969
   },
-  "notes": "Nudos y tramas, hebras y temporalidades, fuentes candidatas y piezas en Trenzador; compartir en Escribir y encuestas colaborativas y públicas.",
-  "date": "2026-12-12T09:01:04.002Z"
+  "notes": "Correcciones de la Bóveda en Trenzador, línea de tiempo para el asistente, mejoras del Diagramador y diagramas con enlace público.",
+  "date": "2026-12-16T16:11:01.151Z"
 }
