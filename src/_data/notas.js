@@ -20,6 +20,70 @@ module.exports = [
       "Estamos trabajando en la versión 3 de espacio. Para llegar a una versión estable, publicamos betas que puedes probar. La versión 2 ya no recibe cambios: todo lo nuevo y los arreglos llegan por la beta.",
     versiones: [
       {
+        version: "3.0.0-beta.20",
+        fecha: "2026-12-16",
+        cambios: [
+          c("Archivos", "Clic derecho sobre una imagen de tu Pod para quitarle los metadatos (ubicación GPS, fechas, números de serie, autoría), reemplazando el original o dejando al lado una copia «(sin metadatos)». JPEG, PNG y WebP sin recomprimir; también TIFF, HEIC y RAW basados en TIFF. Los CR3 y RAF, todavía no."),
+        ],
+      },
+      {
+        version: "3.0.0-beta.19",
+        fecha: "2026-12-16",
+        cambios: [
+          c("Escribir", "«Cualquiera con el enlace puede verlo» en Compartir: el documento se ve con formato en visor.tecnocooperativa.cl, sin instalar espacio."),
+          c("Diagramador", "Compartir con un enlace público: el diagrama se ve en visor.tecnocooperativa.cl y se actualiza cada vez que lo guardas."),
+          c("Diagramador", "Cambia el tipo de un elemento, mueve una selección a otra capa, reordena las capas, y elige los lados de una flecha o inviértela. El asistente también trabaja con capas, la plantilla de cartografía y el sentido de las flechas."),
+          c("Diagramador", "Los elementos ya no desaparecen al arrastrarlos, el SVG exportado lleva el texto de las flechas y los estilos de cada forma, no se agregan ni pegan elementos en capas ocultas o bloqueadas, y el texto se deshace de a una edición."),
+          c("Trenzador", "Los acontecimientos de la línea de tiempo admiten precisión de año, década y siglo, y un carril para separarlos (por ejemplo, por fuente)."),
+          c("Trenzador", "El asistente lee, agrega, edita y elimina eventos de la línea de tiempo, cada uno con la fecha como aparece en la fuente y los pasajes o fuentes que lo respaldan."),
+          c("Trenzador", "Abrir una unidad desde la Bóveda ya no deja una copia a medias si la bajada se corta: se reintenta, y el error dice qué archivo falló. Sin cambios, ya no sube la unidad cada pocos segundos."),
+        ],
+      },
+      {
+        version: "3.0.0-beta.18",
+        fecha: "2026-12-12",
+        cambios: [
+          c("", "La beta.17 no se publicó: sus cambios llegan con esta."),
+          c("Trenzador", "Las relaciones entre fuentes pasan a llamarse nudos, y la red muestra nudos, tramas y memos. Se pueden eliminar varios nudos de una vez."),
+          c("Trenzador", "La red agrupa las fuentes en hebras, y la línea de tiempo reconstruye temporalidades con acontecimientos, preguntas por aclarar y su fundamentación en fuentes y pasajes. Una trama propone fuentes candidatas desde la red, que revisas en el lector y aceptas o descartas."),
+          c("Trenzador", "Piezas en Markdown que invocan tramas, hallazgos y otras piezas, y citan las fuentes en APA."),
+          c("Trenzador", "Cada unidad declara sus tipos de fuente, con el código de su identificador y los datos de su ficha. Hay dos configuraciones de partida, trabajo de campo e investigación documental, en Corpus › Configuración. Participantes y diagramas también pueden ser fuentes."),
+          c("Trenzador", "Agrega varias fuentes a la vez, desde la última carpeta o arrastrando archivos sobre la ventana, y revísalas antes. Si el nombre del archivo trae un identificador (DDC-010.pages), se usa."),
+          c("Trenzador", "Lee los PDF sobre el original, con una columna de fuentes con buscador. Los PDF convertidos a Markdown marcan cada página y las citas se ubican por página («p. 12»)."),
+          c("Trenzador", "Los paneles cambian de ancho arrastrando su borde. En Codificación, los pasajes se editan en tarjetas, y la ficha de una trama se lee como un texto."),
+          c("Trenzador", "Claude puede trabajar sobre un corpus: buscar, editar fuentes, tipos, códigos y pasajes, fusionar y agrupar códigos, editar tramas, renombrar fuentes en bloque y limpiar relaciones. Además, se entera de inmediato cuando cambian las herramientas de espacio."),
+          c("Escribir", "Comparte un documento con otras personas: lo editan y, al guardar, cada una ve lo que guardaron las demás."),
+          c("Encuestador", "Edita una encuesta entre varias personas. Cada encuesta publicada tiene código corto, enlace y QR, y puede abrirse a cualquiera con el código, con respuestas siempre anónimas."),
+          c("Diagramador", "Las flechas pueden llevar un texto corto."),
+          c("Archivos", "En desarrollo: borrar manda a la papelera del Pod, con «Deshacer», y las carpetas se descargan como ZIP."),
+          c("", "Trenzador y Diagramador ya no capturan ⌘S ni la barra espaciadora cuando hay otra app delante. Compartir funciona aunque el permiso venga de una carpeta superior, y la vista ya no se queda en «Cargando…» si falla."),
+        ],
+      },
+      {
+        version: "3.0.0-beta.16",
+        fecha: "2026-12-02",
+        cambios: [
+          c("Diagramador", "Plantilla «Cartografía institucional», con una paleta de espacios y capas que se ocultan o bloquean. Los diagramas existentes pasan a una capa General sin perder nada."),
+          c("Diagramador", "Exporta SVG y JSON editable, e importa copias sin pisar el original. Trae menús contextuales, atajos y tutoriales básicos."),
+          c("Diagramador", "Selección múltiple, copiar y pegar, duplicar, alinear, distribuir y ordenar."),
+          c("Diagramador", "Más espacio para el lienzo: la lista de diagramas pasa a un menú «Diagramas» en la barra superior y el inspector se oculta con ⌘\\. Los textos sobre las formas se leen con contraste suficiente."),
+          c("", "Las mini-apps del catálogo de la cooperativa pueden conversar con la IA cooperativa a través de espacio. Antes del primer envío, espacio te pide acuerdo y te dice a dónde va el texto. La mini-app no gana acceso a internet ni a más carpetas de tu Pod, y tiene topes de mensajes y de pedidos."),
+        ],
+      },
+      {
+        version: "3.0.0-beta.15",
+        fecha: "2026-12-02",
+        cambios: [
+          c("", "Abre una app en su propia ventana: clic derecho en su pestaña › «Abrir en ventana nueva»."),
+          c("", "Temas nuevos de espacio, oscuro y claro, con una tipografía unificada."),
+          c("Trenzador", "Guarda las unidades hermenéuticas en la Bóveda de tu Pod. La unidad sigue siendo una copia de trabajo en tu computador, y la réplica cifrada es la de referencia. Antes de subir, se compara con la del Pod para no pisar cambios hechos desde otro computador."),
+          c("Trenzador", "Menú de proceso vertical a la izquierda, que se pliega a una franja de iconos, con las vistas en el orden del trabajo: Corpus → Análisis → Visualizaciones. Abre directo la última unidad, sin pantalla de entrada."),
+          c("Trenzador", "Responde más rápido al escribir y al moverse por la red. ⌘S guarda lo que tengas entre manos en la vista activa."),
+          c("Trenzador", "Propiedades, los detalles de una relación y el menú lateral vuelven a desplazarse, y el menú de un pasaje del Libro de códigos ya no apunta a otro pasaje."),
+          c("", "Los pedidos a la IA de la cooperativa (IA, Generativa y la revisión de datos sensibles de Trenzador) van firmados con tu sesión. Sin sesión no se envía nada y espacio te pide entrar.", true),
+        ],
+      },
+      {
         version: "3.0.0-beta.14",
         fecha: "2026-11-30",
         cambios: [
