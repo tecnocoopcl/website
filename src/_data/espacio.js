@@ -15,8 +15,19 @@ function descargas(feed) {
   };
 }
 
-module.exports = {
-  ...descargas(latest),
-  // La beta solo se muestra si es más nueva que la estable (si no, ya se publicó).
-  beta: beta.version === latest.version || beta.version.startsWith(`${latest.version}-`) ? null : descargas(beta),
-};
+// La 3.0 sigue en beta, pero es la única versión que mantenemos: el sitio ofrece la última beta
+// como descarga principal. Esto solo cambia lo que se descarga desde la web; latest.json (el
+// canal estable con que se actualiza la app) no se toca, así que nadie con la 2.x salta solo a la beta.
+// Cuando salga la 3.0.0 estable, vuelve a `false`.
+const BETA_COMO_DESCARGA = true;
+
+const betaEsMasNueva = !(beta.version === latest.version || beta.version.startsWith(`${latest.version}-`));
+
+module.exports = BETA_COMO_DESCARGA && betaEsMasNueva
+  ? { ...descargas(beta), esBeta: true, beta: null }
+  : {
+      ...descargas(latest),
+      esBeta: false,
+      // La beta solo se muestra si es más nueva que la estable (si no, ya se publicó).
+      beta: betaEsMasNueva ? descargas(beta) : null,
+    };

@@ -16,7 +16,7 @@ permalink: /aplicaciones/espacio/
     <div class="descarga">
       {% include "partials/descarga.njk" %}
     </div>
-    <p class="split-btn__hint descarga">Versión {{ espacio.version }}, <a href="/docs/comenzando/instalar-espacio/">Guía de instalación</a></p>
+    <p class="split-btn__hint descarga">Versión {{ espacio.version }}{% if espacio.esBeta %} (beta: puede tener errores){% endif %}, <a href="/docs/comenzando/instalar-espacio/">Guía de instalación</a></p>
     {% if espacio.beta %}
     <p class="descarga-beta" id="beta">
       <strong>Versión beta {{ espacio.beta.version }}</strong>: prueba lo que viene antes que nadie. Puede tener errores.<br>

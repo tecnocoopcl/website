@@ -7,7 +7,7 @@ permalink: /notas-de-version/
 <section class="page-content">
   <div class="wrap">
     <h1>Notas de versión</h1>
-    <p class="lede">Las novedades de cada versión de <a href="/aplicaciones/espacio/">espacio</a>, la app de escritorio de la cooperativa, de la más nueva a la más antigua. La versión estable es la {{ espacio.version }}.</p>
+    <p class="lede">Las novedades de cada versión de <a href="/aplicaciones/espacio/">espacio</a>, la app de escritorio de la cooperativa, de la más nueva a la más antigua. {% if espacio.esBeta %}La versión que se descarga hoy es la beta {{ espacio.version }}.{% else %}La versión estable es la {{ espacio.version }}.{% endif %}</p>
     <p class="notas__ayuda">¿Buscas el detalle técnico? Está en el <a href="https://github.com/tecnocoopcl/espacio/blob/main/CHANGELOG.md" target="_blank" rel="noopener">CHANGELOG de espacio</a>. Para instalar o actualizar, mira la <a href="/docs/comenzando/instalar-espacio/">guía de instalación</a>.</p>
 
     {% for serie in notas %}
