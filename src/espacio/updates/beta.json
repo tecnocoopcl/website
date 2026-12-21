@@ -1,17 +1,17 @@
 {
-  "version": "3.0.0-beta.20",
+  "version": "3.0.0-beta.21",
   "dmg": {
-    "file": "espacio-3.0.0-beta.20-arm64.dmg",
-    "url": "https://pods.tecnocooperativa.cl/tecnocooperativa/espacio/versiones/espacio-3.0.0-beta.20-arm64.dmg",
-    "sha512": "ScJUFEG7qizhX207vB+Zd6lu70K8+yFCeFojlW18KwKGdLZxn4n/QQibnfW/eTK8t6CbG3sdzGWFPYdXjKIU8A==",
-    "size": 128369700
+    "file": "espacio-3.0.0-beta.21-arm64.dmg",
+    "url": "https://pods.tecnocooperativa.cl/tecnocooperativa/espacio/versiones/espacio-3.0.0-beta.21-arm64.dmg",
+    "sha512": "fTyxEFRzz5kgwDpGu4j3AkhyMt61vEhbfk+sgAcXl5jk4DMCr0R+KaJWA8q+uW6mpG3uiVji4teC5wPqEidukg==",
+    "size": 128339128
   },
   "dmgX64": {
-    "file": "espacio-3.0.0-beta.20-x64.dmg",
-    "url": "https://pods.tecnocooperativa.cl/tecnocooperativa/espacio/versiones/espacio-3.0.0-beta.20-x64.dmg",
-    "sha512": "8862EiYPHllgxCel9I6ARpVQU2Plx5S2XKhxE3YHXKTM+pywub2m8BsOmwPi04iQ85RQ8bUdCsNj8BV2bspBng==",
-    "size": 135294489
+    "file": "espacio-3.0.0-beta.21-x64.dmg",
+    "url": "https://pods.tecnocooperativa.cl/tecnocooperativa/espacio/versiones/espacio-3.0.0-beta.21-x64.dmg",
+    "sha512": "4X5AJiH2ddso0y2FkK2LGs4BqW++EkjX9WeMZskzRsysLJVmf9wLwr7Nx7o9tX/0y1YifzNxgQE98jpDcQB/Aw==",
+    "size": 135302315
   },
-  "notes": "Archivos: quitar metadatos de imágenes (GPS, fechas, seriales, autoría) con clic derecho, en el original o en una copia.",
-  "date": "2026-12-17T00:48:40.949Z"
+  "notes": "Buscar en el pod y menú de acciones en Archivos, Cuaderno con cámara y micrófono para mini-apps, y herramientas de Cuaderno para asistentes.",
+  "date": "2026-12-21T04:29:31.573Z"
 }
