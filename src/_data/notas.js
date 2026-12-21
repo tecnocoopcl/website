@@ -20,6 +20,17 @@ module.exports = [
       "Estamos trabajando en la versión 3 de espacio. Para llegar a una versión estable, publicamos betas que puedes probar. La versión 2 ya no recibe cambios: todo lo nuevo y los arreglos llegan por la beta.",
     versiones: [
       {
+        version: "3.0.0-beta.21",
+        fecha: "2026-12-21",
+        cambios: [
+          c("Archivos", "«Buscar en tu pod» en la barra: busca en los nombres de todo el pod y en el texto de los documentos de Documentos/, sin importar tildes ni mayúsculas, y resalta lo encontrado. Cada app que use el buscador ve solo lo que puede leer."),
+          c("Archivos", "El clic derecho sobre cualquier archivo o carpeta muestra todas sus acciones (abrir, descargar, favoritos, compartir, renombrar, borrar), y cada fila tiene un botón «…» con el mismo menú. Quitar metadatos pasa al submenú Utilidades."),
+          c("Cuaderno", "Cuaderno llega al catálogo: un diario por día y páginas sueltas con tareas y textos, en Documentos/Cuaderno/."),
+          c("Cuaderno", "El asistente lista, lee, busca por texto o #etiqueta, anota y marca tareas, en días y en páginas sueltas."),
+          c("", "Las mini-apps del catálogo pueden pedir cámara y micrófono, siempre con tu acuerdo."),
+        ],
+      },
+      {
         version: "3.0.0-beta.20",
         fecha: "2026-12-16",
         cambios: [
