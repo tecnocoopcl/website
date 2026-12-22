@@ -20,6 +20,17 @@ module.exports = [
       "Estamos trabajando en la versión 3 de espacio. Para llegar a una versión estable, publicamos betas que puedes probar. La versión 2 ya no recibe cambios: todo lo nuevo y los arreglos llegan por la beta.",
     versiones: [
       {
+        version: "3.0.0-beta.22",
+        fecha: "2026-12-22",
+        cambios: [
+          c("", "Actualiza a esta versión: las anteriores sobrecargaban el servidor de los Pods con sus avisos en vivo y lo hacían caer. Ahora espacio revisa cada cierto tiempo: los mensajes nuevos pueden tardar hasta 5 minutos en avisar (con el chat abierto, unos 20 segundos), y los cambios que haces desde otro computador, unos 2 minutos.", true),
+          c("Escribir", "Fórmulas en LaTeX: escríbelas entre $$ y $$ o con el botón ∑, que muestra una vista previa. Haz clic en una fórmula para cambiarla. Al exportar a Word salen como texto LaTeX."),
+          c("Escribir", "Elige la tipografía de la hoja, entre las incluidas y las que tengas instaladas en tu computador."),
+          c("Escribir", "El documento se ve en páginas tamaño carta, en vez de una sola tira larga."),
+          c("Encuestador", "Ya no avisa en el momento si otra persona cambia la encuesta que tienes abierta. Al guardar, los cambios de ambas se siguen juntando."),
+        ],
+      },
+      {
         version: "3.0.0-beta.21",
         fecha: "2026-12-21",
         cambios: [
