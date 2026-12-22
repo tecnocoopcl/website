@@ -1,17 +1,17 @@
 {
-  "version": "3.0.0-beta.21",
+  "version": "3.0.0-beta.22",
   "dmg": {
-    "file": "espacio-3.0.0-beta.21-arm64.dmg",
-    "url": "https://pods.tecnocooperativa.cl/tecnocooperativa/espacio/versiones/espacio-3.0.0-beta.21-arm64.dmg",
-    "sha512": "fTyxEFRzz5kgwDpGu4j3AkhyMt61vEhbfk+sgAcXl5jk4DMCr0R+KaJWA8q+uW6mpG3uiVji4teC5wPqEidukg==",
-    "size": 128339128
+    "file": "espacio-3.0.0-beta.22-arm64.dmg",
+    "url": "https://pods.tecnocooperativa.cl/tecnocooperativa/espacio/versiones/espacio-3.0.0-beta.22-arm64.dmg",
+    "sha512": "QsJBY2nG3c+doF0Y6T5dGM3yBYu4MT4CKO+JhnrdeglrESHkyuBue/i21yYvmCmGgio23W65I4O0qqf38R/4Uw==",
+    "size": 129291929
   },
   "dmgX64": {
-    "file": "espacio-3.0.0-beta.21-x64.dmg",
-    "url": "https://pods.tecnocooperativa.cl/tecnocooperativa/espacio/versiones/espacio-3.0.0-beta.21-x64.dmg",
-    "sha512": "4X5AJiH2ddso0y2FkK2LGs4BqW++EkjX9WeMZskzRsysLJVmf9wLwr7Nx7o9tX/0y1YifzNxgQE98jpDcQB/Aw==",
-    "size": 135302315
+    "file": "espacio-3.0.0-beta.22-x64.dmg",
+    "url": "https://pods.tecnocooperativa.cl/tecnocooperativa/espacio/versiones/espacio-3.0.0-beta.22-x64.dmg",
+    "sha512": "MzO3nVVqJfABGbRI9uz8qaM7gCsPK79CBPECwX68gnc7AWf7OXRtSgeTpZGRbTHOYbW/Nrc/hYhsZ8CgahyAMg==",
+    "size": 136262345
   },
-  "notes": "Buscar en el pod y menú de acciones en Archivos, Cuaderno con cámara y micrófono para mini-apps, y herramientas de Cuaderno para asistentes.",
-  "date": "2026-12-21T04:29:31.573Z"
+  "notes": "Escribir suma fórmulas en LaTeX, elección de tipografía y vista en páginas. espacio deja las notificaciones en vivo, que sobrecargaban el servidor de los Pods: los avisos pueden tardar unos minutos.",
+  "date": "2026-12-22T03:21:55.477Z"
 }
